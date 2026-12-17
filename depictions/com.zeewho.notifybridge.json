@@ -23,7 +23,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "0.0.3"
+          "text": "0.0.4"
         },
         {
           "class": "DepictionTableTextView",
@@ -48,12 +48,12 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "Version 0.0.3",
+          "title": "Version 0.0.4",
           "useBoldText": true
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- Added native RootHide (`iphoneos-arm64e`) package alongside Rootless (`iphoneos-arm64`), no Patcher conversion needed\n- Supports iOS 15+ (including iOS 18 and newer) with IconServices (`ISIcon`) and `LSApplicationRecord` fallbacks\n- Added `BBServer` 3-arg publish hook, iOS 18 notification summary fallback, and FaceTime/video call observer"
+          "markdown": "- Fixed SpringBoard Safe Mode crash (EXC_BAD_ACCESS / double-release under ARC) when resolving app names or icons via `LSApplicationRecord` and `ISIcon` on iOS 17+ RootHide / Rootless\n- Hardened runtime method swizzling with return-type verification and race-free original IMP capture\n- Native RootHide (`iphoneos-arm64e`) and Rootless (`iphoneos-arm64`) dual packages for iOS 15+"
         }
       ]
     }

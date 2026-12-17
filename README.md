@@ -10,12 +10,12 @@ https://zeewho-labs.github.io/zeewho-jb-repo
 
 - 源主页与一键添加：[打开源页面](https://zeewho-labs.github.io/zeewho-jb-repo)
 - 插件名称：**ZEEWHO Notify Bridge**（`com.zeewho.notifybridge`）
-- 当前版本：`0.0.3`
+- 当前版本：`0.0.4`
 - 系统要求：`iOS 15.0+` Rootless / RootHide 越狱（Dopamine、Dopamine-roothide、palera1n、Bootstrap 等，兼容 ElleKit / Substitute / MobileSubstrate）
 - 原生架构：`iphoneos-arm64`（Rootless）+ `iphoneos-arm64e`（RootHide 原生直装，无需 Convert）
 - 直接下载安装包：
-  - Rootless：[com.zeewho.notifybridge_0.0.3_iphoneos-arm64.deb](https://zeewho-labs.github.io/zeewho-jb-repo/debs/com.zeewho.notifybridge_0.0.3_iphoneos-arm64.deb)
-  - RootHide：[com.zeewho.notifybridge_0.0.3_iphoneos-arm64e.deb](https://zeewho-labs.github.io/zeewho-jb-repo/debs/com.zeewho.notifybridge_0.0.3_iphoneos-arm64e.deb)
+  - Rootless：[com.zeewho.notifybridge_0.0.4_iphoneos-arm64.deb](https://zeewho-labs.github.io/zeewho-jb-repo/debs/com.zeewho.notifybridge_0.0.4_iphoneos-arm64.deb)
+  - RootHide：[com.zeewho.notifybridge_0.0.4_iphoneos-arm64e.deb](https://zeewho-labs.github.io/zeewho-jb-repo/debs/com.zeewho.notifybridge_0.0.4_iphoneos-arm64e.deb)
 
 ## 安装步骤
 
