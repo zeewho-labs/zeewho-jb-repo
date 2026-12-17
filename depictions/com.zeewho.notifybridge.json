@@ -1,0 +1,61 @@
+{
+  "minVersion": "0.1",
+  "headerImage": "https://zeewho-labs.github.io/zeewho-jb-repo/CydiaIcon.png",
+  "tintColor": "#0A84FF",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "ZEEWHO Notify Bridge",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Forward iOS notifications and incoming call alerts from SpringBoard over local loopback (`127.0.0.1:41965`) to ZEEWHO for dashboard projection.\n\n- Native Rootless (`iphoneos-arm64`) and RootHide (`iphoneos-arm64e`) dual packages (universal `arm64` + `arm64e`)\n- Pure Objective-C runtime hooks (`NCNotificationDispatcher`, `BBServer`, `TUCallCenter`)\n- Compatible with ElleKit, Substitute, and MobileSubstrate on iOS 15+\n- Strictly local loopback only; no external network traffic"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "0.0.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Architecture",
+          "text": "iphoneos-arm64 / iphoneos-arm64e"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 15.0+ (Rootless & RootHide)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Author",
+          "text": "ZEEWHO Labs"
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Version 0.0.1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Added native RootHide (`iphoneos-arm64e`) package alongside Rootless (`iphoneos-arm64`), no Patcher conversion needed\n- Supports iOS 15+ (including iOS 18 and newer) with IconServices (`ISIcon`) and `LSApplicationRecord` fallbacks\n- Added `BBServer` 3-arg publish hook, iOS 18 notification summary fallback, and FaceTime/video call observer"
+        }
+      ]
+    }
+  ]
+}

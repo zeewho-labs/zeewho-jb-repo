@@ -1,0 +1,38 @@
+Package: com.zeewho.notifybridge
+Name: ZEEWHO Notify Bridge
+Version: 0.0.1
+Architecture: iphoneos-arm64
+Description: Forward iOS notifications and incoming call alerts from SpringBoard to ZEEWHO for dashboard projection. Supports iOS 15+ Rootless and RootHide jailbreaks (arm64 / arm64e).
+Maintainer: ZEEWHO Labs <dev@zeewho.app>
+Author: ZEEWHO Labs
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit | substitute
+Tag: compatible_min::ios15.0
+SileoDepiction: https://zeewho-labs.github.io/zeewho-jb-repo/depictions/com.zeewho.notifybridge.json
+Installed-Size: 277
+Filename: debs/com.zeewho.notifybridge_0.0.1_iphoneos-arm64.deb
+Size: 50958
+MD5sum: 4df6879416f19d1cdc78f0d9bbbcf1e4
+SHA1: e75aa6d66e379c4ec01e115498a2f840f0cb2886
+SHA256: 51f0875b4f4033773bce543ae5fc6bb91348148258f1831c6703a3653ce3c428
+SHA512: 9d64bafe7c02a168df8ffb9ab3348746140e53e4f66bddfe2d191851d710e3e2cac89ce7f97a51b8081fcd0f006dcbca4b4355ceb741b71fdee143e98f280131
+
+Package: com.zeewho.notifybridge
+Name: ZEEWHO Notify Bridge
+Version: 0.0.1
+Architecture: iphoneos-arm64e
+Description: Forward iOS notifications and incoming call alerts from SpringBoard to ZEEWHO for dashboard projection. Supports iOS 15+ Rootless and RootHide jailbreaks (arm64 / arm64e).
+Maintainer: ZEEWHO Labs <dev@zeewho.app>
+Author: ZEEWHO Labs
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | ellekit | substitute
+Tag: compatible_min::ios15.0
+SileoDepiction: https://zeewho-labs.github.io/zeewho-jb-repo/depictions/com.zeewho.notifybridge.json
+Installed-Size: 277
+Filename: debs/com.zeewho.notifybridge_0.0.1_iphoneos-arm64e.deb
+Size: 50960
+MD5sum: 363b930f8c12cb58961130c7659c0095
+SHA1: 738618d2122ebc567a5dc4972780df27a2e56928
+SHA256: 9ce4f3efadf9f5d29518d835315fcea62e106a17648a95bd49ede66e7667072f
+SHA512: a7b314bb807f0d0eb4c83f7c8ea27b6072d54285b71a02b2fc83c6dbde054f522e358ae9a3e4060e2e6c874d605b267a939edff3790890adeb5f077cf7973fe8
+

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ZEEWHO Jailbreak Repo</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0b0d12;
+      --card: #151923;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f5f7fb;
+      --muted: #98a2b3;
+      --accent: #0a84ff;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f4f6fa;
+        --card: #ffffff;
+        --border: rgba(15, 23, 42, 0.08);
+        --text: #0f172a;
+        --muted: #64748b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 18px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 560px; margin: 0 auto; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      margin-bottom: 16px;
+    }
+    .head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+    .head img { width: 56px; height: 56px; border-radius: 14px; }
+    h1 { font-size: 20px; margin: 0; }
+    .sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+    .url {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      word-break: break-all;
+      margin: 12px 0 16px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+    .links {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      font-size: 13px;
+      margin-top: 6px;
+    }
+    .links a { color: var(--muted); text-decoration: none; }
+    .meta { font-size: 13px; color: var(--muted); margin: 0; padding-left: 18px; }
+    .meta li { margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="head">
+        <img src="CydiaIcon.png" alt="ZEEWHO" />
+        <div>
+          <h1>ZEEWHO Jailbreak Repo</h1>
+          <div class="sub">iOS 15+ Rootless &amp; RootHide APT Source</div>
+        </div>
+      </div>
+      <div class="url">https://zeewho-labs.github.io/zeewho-jb-repo</div>
+      <a class="btn" href="sileo://source/https://zeewho-labs.github.io/zeewho-jb-repo">Add to Sileo</a>
+      <div class="links">
+        <a href="zbra://sources/add/https://zeewho-labs.github.io/zeewho-jb-repo">Add to Zebra</a>
+        <a href="debs/com.zeewho.notifybridge_0.0.1_iphoneos-arm64.deb">Rootless .deb</a>
+        <a href="debs/com.zeewho.notifybridge_0.0.1_iphoneos-arm64e.deb">RootHide .deb</a>
+      </div>
+    </div>
+    <div class="card">
+      <h1 style="font-size:16px;margin-bottom:10px;">ZEEWHO Notify Bridge (0.0.1)</h1>
+      <ul class="meta">
+        <li>Package ID: com.zeewho.notifybridge</li>
+        <li>Architectures: iphoneos-arm64 (Rootless) &amp; iphoneos-arm64e (RootHide)</li>
+        <li>Target: SpringBoard -> ZEEWHO loopback 127.0.0.1:41965</li>
+        <li>Install and restart SpringBoard, then open ZEEWHO -> 投屏与车机 -> 投屏设置 -> 通知投屏.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
