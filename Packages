@@ -1,6 +1,6 @@
 Package: com.zeewho.notifybridge
 Name: ZEEWHO Notify Bridge
-Version: 0.0.1
+Version: 0.0.2
 Architecture: iphoneos-arm64
 Description: Forward iOS notifications and incoming call alerts from SpringBoard to ZEEWHO for dashboard projection. Supports iOS 15+ Rootless and RootHide jailbreaks (arm64 / arm64e).
 Maintainer: ZEEWHO Labs <dev@zeewho.app>
@@ -9,17 +9,17 @@ Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit | substitute
 Tag: compatible_min::ios15.0
 SileoDepiction: https://zeewho-labs.github.io/zeewho-jb-repo/depictions/com.zeewho.notifybridge.json
-Installed-Size: 277
-Filename: debs/com.zeewho.notifybridge_0.0.1_iphoneos-arm64.deb
-Size: 50958
-MD5sum: 4df6879416f19d1cdc78f0d9bbbcf1e4
-SHA1: e75aa6d66e379c4ec01e115498a2f840f0cb2886
-SHA256: 51f0875b4f4033773bce543ae5fc6bb91348148258f1831c6703a3653ce3c428
-SHA512: 9d64bafe7c02a168df8ffb9ab3348746140e53e4f66bddfe2d191851d710e3e2cac89ce7f97a51b8081fcd0f006dcbca4b4355ceb741b71fdee143e98f280131
+Installed-Size: 293
+Filename: debs/com.zeewho.notifybridge_0.0.2_iphoneos-arm64.deb
+Size: 52426
+MD5sum: da1616863ec8870fb59482232c968335
+SHA1: a0d69d85e078cc2ee9180da03830b7c0ab81b073
+SHA256: 2d5d4204b8072fe293397f8dcb34b98a615b53a0e6ef86747651658bc5a2e08e
+SHA512: 60a5fd5d0be295f9ae040e5173a0cfa315b4e0f01f9afd72e62675649d612e789ae6ddeef01de3a27add7de5919997961b7bd7eee80c44f0f2b459b6ae947617
 
 Package: com.zeewho.notifybridge
 Name: ZEEWHO Notify Bridge
-Version: 0.0.1
+Version: 0.0.2
 Architecture: iphoneos-arm64e
 Description: Forward iOS notifications and incoming call alerts from SpringBoard to ZEEWHO for dashboard projection. Supports iOS 15+ Rootless and RootHide jailbreaks (arm64 / arm64e).
 Maintainer: ZEEWHO Labs <dev@zeewho.app>
@@ -28,11 +28,11 @@ Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000) | ellekit | substitute
 Tag: compatible_min::ios15.0
 SileoDepiction: https://zeewho-labs.github.io/zeewho-jb-repo/depictions/com.zeewho.notifybridge.json
-Installed-Size: 277
-Filename: debs/com.zeewho.notifybridge_0.0.1_iphoneos-arm64e.deb
-Size: 50960
-MD5sum: 363b930f8c12cb58961130c7659c0095
-SHA1: 738618d2122ebc567a5dc4972780df27a2e56928
-SHA256: 9ce4f3efadf9f5d29518d835315fcea62e106a17648a95bd49ede66e7667072f
-SHA512: a7b314bb807f0d0eb4c83f7c8ea27b6072d54285b71a02b2fc83c6dbde054f522e358ae9a3e4060e2e6c874d605b267a939edff3790890adeb5f077cf7973fe8
+Installed-Size: 293
+Filename: debs/com.zeewho.notifybridge_0.0.2_iphoneos-arm64e.deb
+Size: 52430
+MD5sum: e7506554e5a0d8000c5094bf1e0dfd42
+SHA1: c22dc83105b91d3a53b3749d450b4ccbc304f7ef
+SHA256: 5264938f8c5c9341d80c7d9c0fce1b3d5f923886dba1a55f5d2ac93b69b7da7c
+SHA512: a7585553cb9ee7804c73077820227589d4bcfd3a2809e22b646a944ddb0d9fee1c054f6b45e25b542b2136204233b714f8d59d0d40900ea7024da83608d199b3
 
