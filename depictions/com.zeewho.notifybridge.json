@@ -23,7 +23,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "0.0.2"
+          "text": "0.0.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -48,7 +48,7 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
-          "title": "Version 0.0.2",
+          "title": "Version 0.0.3",
           "useBoldText": true
         },
         {
